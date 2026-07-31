@@ -1,0 +1,19 @@
+article table {
+  border-collapse: collapse;   /* รวมเส้นให้เป็นเส้นเดียว */
+  width: 100%;
+}
+
+article table td {
+  border: 1px solid #ddd;      /* เส้นขอบแต่ละช่อง */
+  padding: 15px;
+  background-color: #fff;
+  vertical-align: top;
+}
+
+article table tr:nth-child(even) td {
+  background-color: #f7f7f7;   /* สลับสีแถวคู่ */
+}
+
+article table tr:hover td {
+  background-color: #fdecec;   /* สีตอนเอาเมาส์ชี้ */
+}
